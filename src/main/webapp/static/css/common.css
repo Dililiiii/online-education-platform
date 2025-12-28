@@ -1,0 +1,258 @@
+/* 全局重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Microsoft YaHei", "Helvetica Neue", sans-serif;
+}
+
+/* 页面背景 */
+body {
+    background: rgba(220, 220, 220, 0.54);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* 认证页面容器 */
+.auth-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 60px); /* 减去底部版权高度 */
+    padding: 20px;
+}
+
+/* 认证页面品牌标题 */
+.auth-brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-brand h1 {
+    font-size: 36px;
+    background: black;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin: 0;
+}
+
+/* 认证页面卡片 */
+.auth-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+    padding: 36px;
+    margin: 0 auto;
+    max-width: 420px;
+    width: 100%;
+}
+
+/* 容器 */
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 顶部导航 */
+.header {
+    background-color: #165DFF;
+    color: white;
+    padding: 16px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 24px;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-title {
+    font-size: 20px;
+    font-weight: bold;
+}
+.header-nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+.header-nav a:hover {
+    color: #E5EFFF;
+}
+
+/* 卡片容器 */
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    padding: 24px;
+    margin: 24px auto;
+    max-width: 500px;
+}
+
+/* 新增用户表单专用卡片 */
+.add-user-card {
+    max-width: 100%;
+    margin: 24px 0;
+}
+
+/* 表单样式 */
+.form-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #165DFF;
+    text-align: center;
+}
+.form-group {
+    margin-bottom: 16px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #666;
+}
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #E5E6EB;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: #165DFF;
+    box-shadow: 0 0 0 2px rgba(22,93,255,0.1);
+}
+.btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+.btn-primary {
+    background-color: #165DFF;
+    color: white;
+}
+.btn-primary:hover {
+    opacity: 0.9;
+}
+.link-text {
+    text-align: center;
+    margin-top: 16px;
+    font-size: 14px;
+}
+.link-text a {
+    color: #165DFF;
+    text-decoration: none;
+}
+.link-text a:hover {
+    text-decoration: underline;
+}
+.error-text {
+    color: #F53F3F;
+    font-size: 13px;
+    margin-top: 4px;
+    text-align: center;
+}
+
+/* 表格样式 */
+.table-container {
+    margin: 24px 0;
+    overflow-x: auto;
+}
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+.data-table th, .data-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #F0F2F5;
+    font-size: 14px;
+}
+.data-table th {
+    background-color: #165DFF;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.data-table tr {
+    transition: background-color 0.3s ease;
+}
+.data-table tr:hover {
+    background-color: #F0F7FF;
+}
+.data-table tr:last-child td {
+    border-bottom: none;
+}
+.btn-operation {
+    padding: 6px 12px;
+    font-size: 13px;
+    border-radius: 4px;
+    text-decoration: none;
+    display: inline-block;
+    margin-right: 8px;
+    transition: all 0.3s ease;
+}
+.btn-delete {
+    background-color: #F53F3F;
+    color: white;
+}
+.btn-delete:hover {
+    background-color: #E03131;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(245, 63, 63, 0.2);
+}
+
+/* 首页欢迎区域 */
+.welcome-area {
+    padding: 32px;
+    background-color: #F0F7FF;
+    border-left: 4px solid #165DFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(22, 93, 255, 0.08);
+    margin: 24px 0;
+}
+.welcome-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #165DFF;
+    margin-bottom: 12px;
+}
+.welcome-desc {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* 底部版权 */
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    color: #999;
+    font-size: 12px;
+    margin-top: 50px;
+}
