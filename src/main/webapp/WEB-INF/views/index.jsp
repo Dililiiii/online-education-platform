@@ -25,10 +25,14 @@
         <div class="welcome-desc">当前角色：${user.role == 'admin' ? '管理员' : (user.role == 'teacher' ? '教师' : '学生')}</div>
     </div>
 
+    <div style="margin: 20px 0; color: #165DFF; font-size: 16px;">
+        进入评论区：<a href="${pageContext.request.contextPath}/comment/page">点击这里</a>
+    </div>
+
     <!-- 仅教师/管理员显示用户管理区域 -->
     <c:if test="${user.role == 'teacher' || user.role == 'admin'}">
         <!-- 新增用户表单 -->
-        <div class="card add-user-card">
+        <div class="card">
             <div class="form-title">新增用户</div>
             <form id="addForm">
                 <div class="form-group">
